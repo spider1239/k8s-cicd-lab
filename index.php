@@ -9,7 +9,7 @@ if ($path === '/healthz') {
 }
 
 echo json_encode([
-    'message' => 'Hello from k8s-cicd-lab',
+    'message' => 'Hello V2',
     'version' => getenv('APP_VERSION') ?: 'dev',
     'pod'     => gethostname(),
 ]);

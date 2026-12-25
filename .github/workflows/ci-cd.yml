@@ -54,4 +54,4 @@ jobs:
         run: |
           kubectl apply -f k8s/service.yaml
           sed "s|IMAGE_PLACEHOLDER|${{ needs.build.outputs.image }}|" k8s/deployment.yaml | kubectl apply -f -
-          kubectl rollout status deployment/demo --timeout=120s
+          kubectl rollout status deployment/demo --timeout=300s
